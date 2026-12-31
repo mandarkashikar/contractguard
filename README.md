@@ -2,7 +2,11 @@
 
 A contract risk review agent that flags risky clauses in three areas: auto-renewal traps, hidden fees, and data sharing.
 
-Built as an MVP in a single session. There is no screenshot in this repo yet.
+Built as an MVP in a single session.
+
+![ContractGuard web demo showing a risk analysis of a sample contract](docs/screenshot.png)
+
+_The web demo with one of the built-in sample contracts. The data shown is made up._
 
 ## What is live and what is a demo
 
